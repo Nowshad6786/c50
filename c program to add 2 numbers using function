@@ -1,0 +1,11 @@
+#include <stdio.h>
+void sum(){
+    int a,b,sum;
+    printf("Enter the value of a and b:\n");
+    scanf("%d%d",&a,&b);
+    sum=a+b;
+    printf("The sum of %d and %d is:%d\n",a,b,sum);
+}
+void main(){
+    sum();
+}
